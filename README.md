@@ -1,2 +1,2 @@
-# helm-hell
-Repository of Helm Charts
+# helm
+Repository of Helm resources
